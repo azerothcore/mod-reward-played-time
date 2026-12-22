@@ -5,6 +5,8 @@
 #include "Configuration/Config.h"
 #include "Define.h"
 #include "GossipDef.h"
+#include "Mail.h"
+#include "ObjectMgr.h"
 #include "Player.h"
 #include "ScriptMgr.h"
 
