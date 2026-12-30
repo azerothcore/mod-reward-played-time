@@ -3,6 +3,7 @@
 #include "AccountMgr.h"
 #include "Chat.h"
 #include "Configuration/Config.h"
+#include "DatabaseEnv.h"
 #include "Define.h"
 #include "GossipDef.h"
 #include "Mail.h"
